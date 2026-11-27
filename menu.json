@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "created": "2026-11-20",
+    "name": "Chicken Tikka",
+    "category": "Starters",
+    "price": 450,
+    "description": "Char-grilled chicken tikka with mint chutney.",
+    "available": true
+  },
+  {
+    "id": 2,
+    "created": "2026-11-20",
+    "name": "Chicken Biryani",
+    "category": "Mains",
+    "price": 650,
+    "description": "Fragrant basmati rice, chicken, raita and salad.",
+    "available": true
+  },
+  {
+    "id": 3,
+    "created": "2026-11-20",
+    "name": "Beef Karahi",
+    "category": "Mains",
+    "price": 950,
+    "description": "Slow-cooked beef karahi with green chillies.",
+    "available": true
+  },
+  {
+    "id": 4,
+    "created": "2026-11-20",
+    "name": "Gulab Jamun (2 pc)",
+    "category": "Desserts",
+    "price": 200,
+    "description": "Warm gulab jamun in syrup.",
+    "available": true
+  },
+  {
+    "id": 5,
+    "created": "2026-11-20",
+    "name": "Mint Margarita",
+    "category": "Drinks",
+    "price": 250,
+    "description": "Fresh mint, lemon and soda.",
+    "available": true
+  },
+  {
+    "id": 6,
+    "created": "2026-11-20",
+    "name": "Zinger Burger",
+    "category": "Mains",
+    "price": 550,
+    "description": "Crispy zinger fillet, cheese and fries.",
+    "available": false
+  }
+]
